@@ -101,4 +101,4 @@ if __name__ == '__main__':
 ```
 
 
-A video demonstrating the reproduction process and the observed behavior is available at: xxxX
+A video demonstrating the reproduction process and the observed behavior is available at: https://github.com/REYu6/PX4-vul/blob/main/MAVLink_FTP/MAVLink_FTP.mp4
