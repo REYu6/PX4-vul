@@ -288,3 +288,7 @@ if __name__ == '__main__':
 * Issue: https://github.com/PX4/PX4-Autopilot/issues/28349
 * Fix PR: https://github.com/PX4/PX4-Autopilot/pull/28435
 * PoC: `poc3_ftp_write_whitelist_bypass_hw.py` (embedded above and attached to the issue)
+
+
+> [Discoverer]
+> RE_yu; Zhi Wang (Nankai University); Hengming Zhang(Nankai University); WanPeng Li(University of Liverpool)
